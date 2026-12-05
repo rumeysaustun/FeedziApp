@@ -88,6 +88,7 @@ Görseller `store/` klasöründe:
 > • Sayı çekilişi, yazı tura, zar at (1–12 zar, 4–20 yüzlü)
 > • Kazananı açıklayan dikey video: Instagram Hikâye ve Reels için tek dokunuşla
 > • Kazananlar için paylaşmaya hazır çekiliş görseli
+> • Biyografi ve açıklamalar için Instagram yazı tipleri (kalın, italik, el yazısı…)
 > • Sonuçları kopyala, CSV ya da Excel olarak kaydet
 >
 > ★ Kolay
@@ -120,6 +121,7 @@ Görseller `store/` klasöründe:
 > • Random number, coin flip and dice roller (1–12 dice, D4 to D20)
 > • A vertical winner-reveal video, ready for Instagram Stories and Reels
 > • A ready-to-share image for your winners
+> • Instagram fonts for your bio and captions (bold, italic, script…)
 > • Copy results or save them as CSV or Excel
 >
 > ★ Simple

@@ -6,7 +6,8 @@ Uygulama, sitenin **kendi sayfalarını** içinde taşır. Bu yüzden sitedeki h
 
 - Instagram, YouTube, Facebook ve çoklu gönderi çekilişi
 - İsim listesi, takım oluşturucu, sayı çekilişi, çark, yazı tura, zar
-- Çekiliş görseli ve kanıt bağlantısı
+- Çekiliş görseli, kazanan videosu ve kanıt bağlantısı
+- Instagram yazı tipleri (biyografi ve açıklamalar için)
 - 13 dil, açık/koyu tema ve rehberler
 
 Bunlara ek olarak **uygulamaya özel** olanlar:
