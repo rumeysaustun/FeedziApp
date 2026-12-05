@@ -169,6 +169,14 @@ function buildMenu() {
     link.append(el("span", { className: "app-tool-icon" }, [icon(page.icon)]), el("span", { textContent: page.name }));
     tools.append(link);
   }
+  // Geçmiş çekilişlerim: bu cihazda yapılan kanıtlı çekilişler (site: public/js/history.js).
+  const historyPage = nav.pages.history;
+  if (historyPage) {
+    const link = el("a", { className: "app-tool app-tool-wide", href: historyPage.href });
+    if (nav.page === "history") link.setAttribute("aria-current", "page");
+    link.append(el("span", { className: "app-tool-icon" }, [icon(historyPage.icon)]), el("span", { textContent: historyPage.name }));
+    tools.append(link);
+  }
 
   // Ayarlar: dil ve tema
   const language = el("select", { className: "app-select", id: "appLang" });

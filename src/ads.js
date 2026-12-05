@@ -13,7 +13,7 @@ import { AdMob, AdmobConsentStatus, BannerAdPluginEvents, BannerAdPosition, Bann
 const CONFIG = __ADS_CONFIG__;
 const KEYS = { installedAt: "feedzi.app.installedAt", lastInterstitial: "feedzi.app.lastInterstitial" };
 /** Banner gösterilmeyen sayfalar (öğretici, kanıt, rehber ve bilgi sayfaları). */
-const NO_BANNER_PAGES = new Set(["home", "result", "about", "guides", "notFound"]);
+const NO_BANNER_PAGES = new Set(["home", "result", "about", "guides", "notFound", "history"]);
 const MINUTE = 60_000;
 
 export function createAds({ native }) {

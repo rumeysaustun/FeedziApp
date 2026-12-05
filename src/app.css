@@ -232,6 +232,20 @@ body.rec .app-tabs {
   text-decoration: none;
 }
 
+.app-tool-wide {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  justify-content: center;
+  padding: 8px 12px;
+  font-size: 13.5px;
+}
+
+.app-tool-wide .app-tool-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+}
+
 .app-tool[aria-current="page"] {
   border-color: var(--accent);
 }
