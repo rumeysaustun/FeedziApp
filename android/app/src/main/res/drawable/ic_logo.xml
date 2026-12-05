@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Feedzi logosu (public/logo.svg'nin Android karşılığı): açılış ekranında kullanılır -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path android:pathData="M16,0h32a16,16 0,0 1,16,16v32a16,16 0,0 1,-16,16h-32a16,16 0,0 1,-16,-16v-32a16,16 0,0 1,16,-16z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="64" android:endY="64">
+                    <item android:color="#F58529" android:offset="0" />
+                    <item android:color="#DD2A7B" android:offset="0.45" />
+                    <item android:color="#8134AF" android:offset="0.75" />
+                    <item android:color="#515BD4" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FFFFFF" android:pathData="M19,14h26a9,9 0,0 1,9,9v14a9,9 0,0 1,-9,9H32l-10,8v-8h-3a9,9 0,0 1,-9,-9V23a9,9 0,0 1,9,-9z" />
+    <path android:pathData="M32,18.5l3.2,6.5 7.2,1 -5.2,5.1 1.2,7.1L32,34.8l-6.4,3.4 1.2,-7.1 -5.2,-5.1 7.2,-1z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="22.2" android:startY="18.5" android:endX="42.4" android:endY="38.2">
+                    <item android:color="#F58529" android:offset="0" />
+                    <item android:color="#DD2A7B" android:offset="0.45" />
+                    <item android:color="#8134AF" android:offset="0.75" />
+                    <item android:color="#515BD4" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

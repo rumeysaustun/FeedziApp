@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ açılış ekranı simgesi: 288dp alanın ortasında 120dp logo (daire maskesinin içinde kalır) -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_logo"
+    android:inset="84dp" />

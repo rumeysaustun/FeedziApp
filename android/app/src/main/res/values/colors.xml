@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sitenin zemin rengi (styles.css, değişken: bg); açılış ekranı ve sistem çubuklarının arkası -->
+    <color name="splash_background">#F6F6F9</color>
+    <color name="colorPrimary">#DD2A7B</color>
+    <color name="colorPrimaryDark">#8134AF</color>
+    <color name="colorAccent">#DD2A7B</color>
+</resources>

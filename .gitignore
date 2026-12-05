@@ -1,0 +1,3 @@
+node_modules/
+# Derlemede üretilir (npm run build): sitenin sayfaları + uygulama kabuğu
+www/
