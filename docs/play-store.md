@@ -86,6 +86,7 @@ Görseller `store/` klasöründe:
 > • İsim listesinden kura çek ya da listeyi eşit gruplara böl (takım oluşturucu)
 > • Çekiliş çarkı: isimleri yaz, çevir; Evet/Hayır ve harf çarkı hazır
 > • Sayı çekilişi, yazı tura, zar at (1–12 zar, 4–20 yüzlü)
+> • Kazananı açıklayan dikey video: Instagram Hikâye ve Reels için tek dokunuşla
 > • Kazananlar için paylaşmaya hazır çekiliş görseli
 > • Sonuçları kopyala, CSV ya da Excel olarak kaydet
 >
@@ -117,6 +118,7 @@ Görseller `store/` klasöründe:
 > • Draw names from a list or split it into equal teams
 > • Spinning wheel with ready-made Yes/No and letter wheels
 > • Random number, coin flip and dice roller (1–12 dice, D4 to D20)
+> • A vertical winner-reveal video, ready for Instagram Stories and Reels
 > • A ready-to-share image for your winners
 > • Copy results or save them as CSV or Excel
 >
