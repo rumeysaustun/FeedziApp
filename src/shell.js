@@ -36,7 +36,7 @@ const KEYS = {
   login: "feedzi.app.login",
   theme: "feedzi.theme", // sitenin tema anahtarı (public/js/nav.js)
 };
-const LOGIN_PREFIX = { instagram: "ig", facebook: "fb" };
+const LOGIN_PREFIX = { instagram: "ig", facebook: "fb", threads: "th" };
 const LOGIN_MAX_AGE_MS = 15 * 60 * 1000;
 const TABS = ["home", "instagram", "list", "wheel"];
 const MENU_TOOLS = ["instagram", "youtube", "facebook", "multi", "list", "wheel", "teams", "numbers", "coin", "dice", "image", "fonts"];
