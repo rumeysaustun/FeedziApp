@@ -67,11 +67,14 @@ Görseller `store/` klasöründe:
 
 **Kısa açıklama** (en fazla 80 karakter)
 
-> Yorumlardan ve listeden adil çekiliş; çark, takım, yazı tura ve zar. Ücretsiz.
+> Yorum sınırı olmadan ücretsiz çekiliş; çark, takım, yazı tura ve zar.
 
 **Uzun açıklama**
 
 > Feedzi ile çekilişlerini adil, hızlı ve ücretsiz yap.
+>
+> ★ Tamamen ücretsiz, sınır yok
+> Yorum sayısına ve günlük çekiliş sayısına sınır yok. Gizli ücret, abonelik ya da "ilk 100 yorum" gibi bir kısıtlama da yok.
 >
 > ★ Yorumlardan çekiliş
 > Instagram, YouTube ya da Facebook gönderinin bağlantısını yapıştır. Feedzi yorumları toplar; etiket sayısı, zorunlu kelime, son katılım zamanı, tekrar eden katılımlar ve yedek kazanan gibi kuralları otomatik uygular. Birden fazla gönderiyi tek çekilişte birleştirebilirsin.
@@ -87,7 +90,7 @@ Görseller `store/` klasöründe:
 > • Sonuçları kopyala, CSV ya da Excel olarak kaydet
 >
 > ★ Kolay
-> Üyelik yok. İlk açılışta kısa bir öğretici var. 13 dilde, açık ve koyu temayla çalışır.
+> Üyelik yok. İlk açılışta kısa bir öğretici var. Geçmiş çekilişlerin ve kanıt bağlantıların cihazında saklanır. 13 dilde, açık ve koyu temayla çalışır.
 >
 > Feedzi; Instagram, Meta, YouTube veya Google ile bağlantılı değildir ve onlar tarafından desteklenmez.
 
@@ -95,11 +98,14 @@ Görseller `store/` klasöründe:
 
 **Short description**
 
-> Fair giveaways from comments or lists, plus wheel, teams, coin & dice. Free.
+> Free giveaways with no comment limit, plus wheel, teams, coin & dice.
 
 **Full description**
 
 > Run fair, fast and free giveaways with Feedzi.
+>
+> ★ Completely free, no limits
+> No limit on comments or on how many draws you run per day. No hidden fees, no subscription and no "first 100 comments" cap.
 >
 > ★ Giveaways from comments
 > Paste the link of an Instagram, YouTube or Facebook post. Feedzi collects the comments and applies your rules automatically: minimum tags, a required word, an entry deadline, duplicate entries and backup winners. You can combine several posts into one giveaway.
@@ -115,7 +121,7 @@ Görseller `store/` klasöründe:
 > • Copy results or save them as CSV or Excel
 >
 > ★ Simple
-> No sign-up. A short tutorial on first launch. 13 languages, light and dark theme.
+> No sign-up. A short tutorial on first launch. Your past draws and proof links are saved on your device. 13 languages, light and dark theme.
 >
 > Feedzi is not affiliated with or endorsed by Instagram, Meta, YouTube or Google.
 

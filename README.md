@@ -16,6 +16,7 @@ Bunlara ek olarak **uygulamaya özel** olanlar:
 | İlk açılışta 4 adımlı öğretici ve dil seçimi (Menü → "Nasıl kullanılır?" ile yeniden açılır) | `src/shell.js` → `openOnboarding` |
 | Alt sekme çubuğu: Ana sayfa · Instagram · İsim listesi · Çark · Menü | `buildTabBar` |
 | Menü paneli: tüm araçlar, dil, tema, rehberler, gizlilik, uygulamayı paylaş/değerlendir | `buildMenu` |
+| Menü → "Geçmiş çekilişlerim": bu cihazda yapılan kanıtlı çekilişler (sayfa siteden gelir) | `buildMenu`, site: `public/js/history.js` |
 | Instagram/Facebook girişi telefonun tarayıcısında açılır ve uygulamaya geri döner | `startLogin`, `finishLogin` (sunucu: InstaCekilis `functions/_lib/appLogin.ts`) |
 | Sonuç, CSV, Excel ve görsel kaydetme telefonun "Kaydet / Paylaş" menüsüyle yapılır | `window.FeedziApp.saveFile` |
 | Android geri tuşu: önce açık pencereyi kapatır, sonra geri gider | `onBack` |
