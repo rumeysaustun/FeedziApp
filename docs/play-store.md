@@ -86,6 +86,7 @@ Görseller `store/` klasöründe:
 > • İsim listesinden kura çek ya da listeyi eşit gruplara böl (takım oluşturucu)
 > • Çekiliş çarkı: isimleri yaz, çevir; Evet/Hayır ve harf çarkı hazır
 > • Sayı çekilişi, yazı tura, zar at (1–12 zar, 4–20 yüzlü)
+> • Rastgele renk: renk çarkı (gökkuşağı, pastel, neon, takım renkleri) ve renk üretici (ad, HEX, RGB)
 > • Kazananı açıklayan dikey video: Instagram Hikâye ve Reels için tek dokunuşla
 > • Kazananlar için paylaşmaya hazır çekiliş görseli
 > • Biyografi ve açıklamalar için Instagram yazı tipleri (kalın, italik, el yazısı…)
@@ -119,6 +120,7 @@ Görseller `store/` klasöründe:
 > • Draw names from a list or split it into equal teams
 > • Spinning wheel with ready-made Yes/No and letter wheels
 > • Random number, coin flip and dice roller (1–12 dice, D4 to D20)
+> • Random color: color wheel (rainbow, pastel, neon, team colors) and color generator (name, HEX, RGB)
 > • A vertical winner-reveal video, ready for Instagram Stories and Reels
 > • A ready-to-share image for your winners
 > • Instagram fonts for your bio and captions (bold, italic, script…)
