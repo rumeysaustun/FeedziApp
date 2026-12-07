@@ -84,11 +84,12 @@ Görseller `store/` klasöründe:
 >
 > ★ Liste, çark ve daha fazlası
 > • İsim listesinden kura çek ya da listeyi eşit gruplara böl (takım oluşturucu)
-> • Çekiliş çarkı: isimleri yaz, çevir; Evet/Hayır ve harf çarkı hazır
+> • Çekiliş çarkı: isimleri yaz, çevir; harf çarkı hazır
+> • Evet Hayır Çarkı: sorunu yaz, çevir; istersen “belki” de ekle
 > • Sayı çekilişi, yazı tura, zar at (1–12 zar, 4–20 yüzlü)
 > • Rastgele renk: renk çarkı (gökkuşağı, pastel, neon, takım renkleri) ve renk üretici (ad, HEX, RGB)
 > • Kazananı açıklayan dikey video: Instagram Hikâye ve Reels için tek dokunuşla
-> • Kazananlar için paylaşmaya hazır çekiliş görseli
+> • Kazananlar için paylaşmaya hazır çekiliş görseli: Klasik, Konfeti, Sade ve Neon şablonları
 > • Biyografi ve açıklamalar için Instagram yazı tipleri (kalın, italik, el yazısı…)
 > • Sonuçları kopyala, CSV ya da Excel olarak kaydet
 >
@@ -118,11 +119,12 @@ Görseller `store/` klasöründe:
 >
 > ★ Lists, wheel and more
 > • Draw names from a list or split it into equal teams
-> • Spinning wheel with ready-made Yes/No and letter wheels
+> • Spinning wheel with a ready-made letter wheel
+> • Yes or No wheel: type your question and spin; add “maybe” if you like
 > • Random number, coin flip and dice roller (1–12 dice, D4 to D20)
 > • Random color: color wheel (rainbow, pastel, neon, team colors) and color generator (name, HEX, RGB)
 > • A vertical winner-reveal video, ready for Instagram Stories and Reels
-> • A ready-to-share image for your winners
+> • A ready-to-share image for your winners: Classic, Confetti, Minimal and Neon templates
 > • Instagram fonts for your bio and captions (bold, italic, script…)
 > • Copy results or save them as CSV or Excel
 >

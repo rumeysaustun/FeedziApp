@@ -5,7 +5,7 @@ heyfeedzi.com'un Android uygulaması (paket adı: `com.goosetroublestudio.feedzi
 Uygulama, sitenin **kendi sayfalarını** içinde taşır. Bu yüzden sitedeki her özellik uygulamada da aynen var ve sitede yapılan her geliştirme uygulamaya da gelir:
 
 - Instagram, YouTube, Facebook ve çoklu gönderi çekilişi
-- İsim listesi, takım oluşturucu, sayı çekilişi, çark, yazı tura, zar, rastgele renk (renk çarkı + renk üretici)
+- İsim listesi, takım oluşturucu, sayı çekilişi, çark, evet hayır çarkı, yazı tura, zar, rastgele renk (renk çarkı + renk üretici)
 - Çekiliş görseli, kazanan videosu ve kanıt bağlantısı
 - Instagram yazı tipleri (biyografi ve açıklamalar için)
 - 13 dil, açık/koyu tema ve rehberler
