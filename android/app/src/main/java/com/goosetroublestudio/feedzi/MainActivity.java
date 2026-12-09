@@ -13,6 +13,8 @@ public class MainActivity extends BridgeActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        // Uygulamanın kendi eklentileri köprü kurulmadan önce kaydedilir (InAppReviewPlugin: Play puanlama penceresi).
+        registerPlugin(InAppReviewPlugin.class);
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         bridge.setWebViewClient(new SitePagesWebViewClient(bridge));

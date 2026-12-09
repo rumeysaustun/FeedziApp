@@ -23,6 +23,7 @@ Bunlara ek olarak **uygulamaya özel** olanlar:
 | Android geri tuşu: önce açık pencereyi kapatır, sonra geri gider | `onBack` |
 | Ana butonlarda hafif titreşim, temaya uyan durum çubuğu, "İnternet yok" uyarısı | `addHaptics`, `watchTheme`, `watchConnection` |
 | AdMob reklam yerleri (şimdilik kapalı) | `src/ads.js`, `src/ads.config.json` |
+| 3 başarılı çekilişten sonra Google Play puanlama penceresi (en fazla 4 ayda bir; gösterip göstermemeye Google karar verir) | `watchDraws`, `android/…/InAppReviewPlugin.java` |
 
 Uygulama metinleri 13 dilde `src/strings.js` dosyasındadır. Araç adları ise sitenin dil dosyalarından gelir.
 

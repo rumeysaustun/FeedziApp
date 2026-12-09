@@ -8,6 +8,7 @@
 //   gezinme      alt sekme çubuğu, "Menü" paneli (tüm araçlar, dil, tema, yardım), Android geri tuşu
 //   giriş        Instagram / Facebook girişi telefonun tarayıcısında açılır, sonuç uygulamaya döner
 //   dokunuş      ana butonlarda hafif titreşim, durum çubuğu rengi, internet yok uyarısı
+//   puanlama     birkaç başarılı çekilişten sonra Google Play'in uygulama içi puanlama penceresi
 //   reklam       AdMob (ads.js; src/ads.config.json kapalıysa hiçbir şey yapmaz)
 //
 // Sayfanın bilgileri (dil, sayfa, araçların adresleri) derlemede #app-nav'a yazılır.
@@ -15,7 +16,7 @@
 import { App } from "@capacitor/app";
 import { Browser } from "@capacitor/browser";
 import { Clipboard } from "@capacitor/clipboard";
-import { Capacitor, CapacitorCookies, SystemBars, SystemBarsStyle } from "@capacitor/core";
+import { Capacitor, CapacitorCookies, registerPlugin, SystemBars, SystemBarsStyle } from "@capacitor/core";
 import { Directory, Filesystem } from "@capacitor/filesystem";
 import { Haptics, ImpactStyle } from "@capacitor/haptics";
 import { Share } from "@capacitor/share";
@@ -35,6 +36,7 @@ const KEYS = {
   started: "feedzi.app.started",
   login: "feedzi.app.login",
   theme: "feedzi.theme", // sitenin tema anahtarı (public/js/nav.js)
+  review: "feedzi.app.review",
 };
 const LOGIN_PREFIX = { instagram: "ig", facebook: "fb", threads: "th" };
 const LOGIN_MAX_AGE_MS = 15 * 60 * 1000;
@@ -44,6 +46,8 @@ const MENU_TOOLS = ["instagram", "youtube", "facebook", "multi", "list", "wheel"
 const nav = readNav();
 const text = STRINGS[nav?.lang] ?? STRINGS.en;
 const ads = createAds({ native: Capacitor.isNativePlatform() });
+/** Uygulamanın kendi eklentisi: android/app/src/main/java/…/InAppReviewPlugin.java */
+const InAppReview = registerPlugin("InAppReview");
 
 document.documentElement.dataset.app = "android";
 
@@ -104,6 +108,7 @@ function start() {
   watchConnection();
   addHaptics();
   if (Capacitor.isNativePlatform()) {
+    watchDraws();
     App.addListener("backButton", onBack);
     App.addListener("appUrlOpen", ({ url }) => finishLogin(url));
     App.getLaunchUrl().then((launch) => launch?.url && finishLogin(launch.url));
@@ -111,6 +116,31 @@ function start() {
   }
   if (!read(localStorage, KEYS.onboarded)) openOnboarding();
   else ads.start(nav.page);
+}
+
+/* ================================================================ Puanlama */
+
+// Kişi birkaç çekilişi başarıyla bitirince (memnunken) Google Play'in uygulama içi puanlama penceresi istenir.
+// Site her çekilişten sonra "feedzi:draw" olayını yayar (InstaCekilis: public/js/history.js → saveDraw).
+// Pencerenin gerçekten açılıp açılmayacağına Google karar verir (kendi kotası var); hata verirse sessizce geçilir.
+const REVIEW_AFTER_DRAWS = 3;
+const REVIEW_EVERY_MS = 120 * 24 * 60 * 60 * 1000; // en fazla 4 ayda bir
+const REVIEW_DELAY_MS = 2500; // önce kazanan ekranı ve konfeti görünsün
+
+function watchDraws() {
+  addEventListener("feedzi:draw", () => {
+    let state;
+    try {
+      state = JSON.parse(read(localStorage, KEYS.review) || "null");
+    } catch {
+      state = null;
+    }
+    const draws = (Number(state?.draws) || 0) + 1;
+    const askedAt = Number(state?.askedAt) || 0;
+    const due = draws >= REVIEW_AFTER_DRAWS && Date.now() - askedAt > REVIEW_EVERY_MS;
+    write(localStorage, KEYS.review, JSON.stringify(due ? { draws: 0, askedAt: Date.now() } : { draws, askedAt }));
+    if (due) setTimeout(() => InAppReview.requestReview().catch(() => {}), REVIEW_DELAY_MS);
+  });
 }
 
 /* ================================================================ Alt sekme çubuğu */
